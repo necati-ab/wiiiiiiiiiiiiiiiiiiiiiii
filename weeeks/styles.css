@@ -1,0 +1,77 @@
+
+       body {
+            width: 80%;
+            margin: 0 auto;
+            background-color: #b2e2ebaf;
+            padding: 20px;
+            }
+            ul{
+                background-color: #333;
+                color: #3af7ae;
+                padding: 10px;
+            }
+            .mainc-content{
+                width: 70%;
+                float: left;
+                padding: 10px;
+            }
+            p{color: rgb(0, 0, 0);}
+            .amfador{
+                font-size: 200px;
+                color: #815a20f6;
+                background-color: #eaffaf;
+                font-style: oblique;
+            }
+            .quantico-regular {
+  font-family: "Quantico", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.quantico-bold {
+  font-family: "Quantico", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.quantico-regular-italic {
+  font-family: "Quantico", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.quantico-bold-italic {
+  font-family: "Quantico", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
+.flex-container{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20%;
+  align-items: center;
+  height: 400px;
+}
+.menu-container{
+
+  color: rgb(155, 104, 250);
+  background-color: bisque;
+  padding: 10%;
+}
+.menu {
+  border: 1px solid rgb(197, 115, 131);
+  width: 900px;
+  display: flex;
+}
+.links{
+  display: flex;
+}
+.photo-grid{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.italic {
+    font-style: italic;
+}
